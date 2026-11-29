@@ -7,7 +7,8 @@ UK electricity distribution cables, cut-outs and boards, taken apart.
 - 17 UK distribution cables (Waveform, Consac, PILC, concentric and split concentric services, triple concentric, LV ABC, 11 kV triplex, 3-core XLPE, PICAS and PILC, 33 kV), built layer by layer: strip them a layer at a time or look at the cut end in section.
 - Cut-outs and boards in exploded view, stage by stage: Series 7 single phase and three phase cut-outs, older black phenolic heads, the cast-iron biscuit tin, and a Bemco 30-way multi-way distribution board, every carrier with its fuse link.
 - Transformers and substations in exploded view: a pole-mounted transformer on its pole (expulsion fuses, surge arresters, LV fuse cabinet), and a ground-mounted unit substation (ring main unit, transformer and LV board in a GRP housing), down to the core and windings.
-- The network journey: from the transmission network through grid and bulk supply points, primary and distribution substations, down the LV mains to the cut-out, each stop opening the matching items.
+- The network journey: from the transmission network through grid and bulk supply points, primary and distribution substations, down the LV mains to the cut-out, as a picture or step by step, each stop opening the matching items.
+- A looped service: two neighbouring houses sharing one service cable, from the main under the footway into the first house's cut-out and on to the next.
 - A 33/11 kV primary substation; 11 kV overhead line equipment (a pole-mounted auto-recloser with its SCADA control cubicle, and an air-break switch disconnector); a slice under the footway showing where the utilities lie; and an earthing systems page (TN-S, TN-C-S/PME, TT).
 - Cable joints (straight, transition and breech), an LV underground link box, an LV distribution pillar and a street lighting cut-out, in exploded view.
 - Works on a PC (mouse and keyboard) and on a phone (drag to turn, pinch to zoom, tap a part).
