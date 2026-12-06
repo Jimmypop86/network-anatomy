@@ -12,7 +12,7 @@ UK electricity distribution cables, cut-outs and boards, taken apart.
 - A looped service: two neighbouring houses sharing one service cable, from the main under the footway into the first house's cut-out and on to the next. And an overhead service: a service spanning from an LV ABC pole to a house, taken off the bundle by insulation-piercing connectors.
 - A 33/11 kV primary substation; 11 kV overhead line equipment (a pole-mounted auto-recloser with its SCADA control cubicle, and an air-break switch disconnector, and a pole where an underground 11 kV cable terminates onto the overhead line); an LV pole where the underground main comes up to join the overhead ABC; a slice under the footway showing where the utilities lie; and an earthing systems page (TN-S, TN-C-S/PME, TT).
 - Cable joints (straight, transition and breech), an LV underground link box, an LV distribution pillar and a street lighting cut-out, in exploded view.
-- Works on a PC (mouse and keyboard) and on a phone (drag to turn, pinch to zoom, tap a part).
+- Works on a PC (mouse and keyboard) and on a phone (drag to turn, pinch to zoom, tap a part). About a 20 MB download.
 
 Application created by James Procter © 2026. All rights reserved: see [LICENSE](LICENSE).
 
