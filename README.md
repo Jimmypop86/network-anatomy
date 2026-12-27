@@ -16,10 +16,11 @@ UK electricity distribution cables, cut-outs and boards, taken apart.
 - A "How electricity works" page: voltage, current and power, three phases, why voltages are stepped up, cable and transformer heating, load through the day, voltage drop, thermal reinforcement and fault level, and overhead lines (auto-reclosers, sag and clearances), with drawn charts.
 - 11 kV wood pole types side by side: terminal, intermediate, section and angle poles, with their crossarms, pin and tension insulators, jumpers, pole-top brackets and stays (band, stay insulator, guard, adjuster, rod and buried anchor).
 - The catalogue is grouped in network order, from substations down to services, cut-outs and larger supplies.
+- A studio viewport: corner, front, side and top views in perspective or orthographic, labels, a scale bar and cable diameters, cross-section, full explode, a blueprint background and full screen.
 - Works on a PC (mouse and keyboard) and on a phone (drag to turn, pinch to zoom, tap a part). About a 20 MB download.
 
 Application created by James Procter © 2026. All rights reserved: see [LICENSE](LICENSE).
 
 This app isn't affiliated with or endorsed by any manufacturer or DNO. Product names belong to their owners and are used only to identify equipment. This app is for education only.
 
-Built with Unity (Web).
+Built with Unity (Web). Set in Inter (SIL Open Font License 1.1) and Roboto Mono (Apache License 2.0).
