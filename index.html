@@ -1,64 +1,36 @@
-<!DOCTYPE html>
-<html lang="en-gb">
+<!doctype html>
+<html lang="en">
 <head>
-  <meta charset="utf-8">
-  <!-- Full window on every screen; no page zoom or scrolling, so pinches and drags go to the library -->
-  <meta name="viewport" content="width=device-width, height=device-height, initial-scale=1.0, user-scalable=no, shrink-to-fit=yes">
-  <meta name="theme-color" content="#171d25">
-  <title>Network Anatomy</title>
-  <style>
-    html, body { margin: 0; padding: 0; width: 100%; height: 100%; overflow: hidden; background: #171d25; }
-    #unity-canvas { width: 100%; height: 100%; display: block; background: #171d25; touch-action: none; outline: none; }
-    #loading { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center;
-               color: #f1f4f7; font: 16px system-ui, -apple-system, "Segoe UI", sans-serif; background: #171d25; }
-    #loading .title { font-size: 20px; font-weight: 600; }
-    #loading .sub { margin-top: 6px; font-size: 13px; color: #aab5c1; }
-    #loading .credit { position: absolute; bottom: 18px; font-size: 12px; color: #8b97a5; text-align: center; padding: 0 16px; }
-    #bar { width: 240px; height: 6px; margin-top: 18px; background: #303b48; border-radius: 3px; overflow: hidden; }
-    #fill { width: 0; height: 100%; background: #19b8c7; transition: width 0.2s; }
-    #error { display: none; margin-top: 18px; max-width: 80%; color: #ff8f8f; font-size: 13px; text-align: center; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Network Anatomy</title>
+<meta name="description" content="An interactive 3D library of the UK electricity distribution network: cables, substations, overhead lines, services and earthing, taken apart layer by layer.">
+<meta name="theme-color" content="#171d25">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='5' fill='%23171d25'/%3E%3Ccircle cx='12' cy='12' r='8' fill='none' stroke='%2319b8c7' stroke-width='2.2'/%3E%3Ccircle cx='12' cy='12' r='3.4' fill='%23d5a36c'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/Inter-Regular.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="app.css">
 </head>
 <body>
-  <canvas id="unity-canvas" tabindex="-1"></canvas>
-  <div id="loading">
-    <div class="title">Network Anatomy</div>
-    <div class="sub">UK distribution cables, cut-outs and boards, taken apart</div>
-    <div id="bar"><div id="fill"></div></div>
-    <div class="credit">Application created by James Procter &copy; 2026 &middot; For education only</div>
-    <div id="error"></div>
+<nav id="left" aria-label="Equipment catalogue"></nav>
+<header id="head"></header>
+<main id="main">
+  <div id="stage">
+    <canvas id="gl" aria-label="3D model. Drag to turn it, scroll to zoom."></canvas>
+    <svg id="lines" aria-hidden="true"></svg>
+    <div id="tags"></div>
+    <div id="modes" role="group" aria-label="View mode"></div>
+    <div id="bar" role="toolbar" aria-label="View tools"></div>
+    <div id="pickbar"></div>
+    <div id="cover"></div>
+    <div id="tip" hidden></div>
+    <div id="wait" role="status">Loading…</div>
   </div>
-  <script>
-    var canvas = document.querySelector("#unity-canvas");
-    var buildUrl = "Build";
-    var loaderUrl = buildUrl + "/WebLibrary.loader.js";
-    var config = {
-      dataUrl: buildUrl + "/WebLibrary.data.unityweb",
-      frameworkUrl: buildUrl + "/WebLibrary.framework.js.unityweb",
-      codeUrl: buildUrl + "/WebLibrary.wasm.unityweb",
-      streamingAssetsUrl: "StreamingAssets",
-      companyName: "DefaultCompany",
-      productName: "Network Sim",
-      productVersion: "4.0.1",
-    };
-    // Phones have very dense screens: cap the resolution so it stays smooth
-    if (/Android|iPhone|iPad|iPod/i.test(navigator.userAgent)) config.devicePixelRatio = Math.min(window.devicePixelRatio || 1, 2);
-
-    var script = document.createElement("script");
-    script.src = loaderUrl;
-    script.onload = function () {
-      createUnityInstance(canvas, config, function (progress) {
-        document.querySelector("#fill").style.width = (100 * progress) + "%";
-      }).then(function () {
-        document.querySelector("#loading").style.display = "none";
-        canvas.focus();
-      }).catch(function (message) {
-        var e = document.querySelector("#error");
-        e.style.display = "block";
-        e.textContent = "Sorry, Network Anatomy couldn't start in this browser: " + message;
-      });
-    };
-    document.body.appendChild(script);
-  </script>
+  <div id="panel"></div>
+</main>
+<aside id="right" aria-label="Information"></aside>
+<footer id="foot"></footer>
+<dialog id="dialog"></dialog>
+<noscript>Network Anatomy needs JavaScript and WebGL to draw its 3D models.</noscript>
+<script src="app.js" type="module"></script>
 </body>
 </html>
